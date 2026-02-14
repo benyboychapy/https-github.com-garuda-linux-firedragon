@@ -1,8 +1,8 @@
 diff --git a/browser/moz.configure b/browser/moz.configure
-index e8b401a7dfb2..cae85ef14fea 100644
+index e0946a23cd1b..a52c4be86406 100644
 --- a/browser/moz.configure
 +++ b/browser/moz.configure
-@@ -13,12 +13,13 @@ imply_option("MOZ_NORMANDY", True)
+@@ -13,13 +13,15 @@ imply_option("MOZ_NORMANDY", True)
  imply_option("MOZ_PROFILE_MIGRATOR", True)
  
  
@@ -12,8 +12,10 @@ index e8b401a7dfb2..cae85ef14fea 100644
  imply_option("MOZ_DEVTOOLS", "all")
  imply_option("BROWSER_CHROME_URL", "chrome://browser/content/browser.xhtml")
  
+ 
 +include("../firedragon/gecko/config/moz.configure")
 +
- option(
-     "--disable-browser-newtab-as-addon",
-     default=True,
++
+ with only_when(target_has_linux_kernel & compile_environment):
+     option(env="MOZ_NO_PIE_COMPAT", help="Enable non-PIE wrapper")
+ 
