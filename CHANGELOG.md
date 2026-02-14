@@ -1,5 +1,15 @@
 # FireDragon ChangeLog
 
+## [FireDragon v12.8.1](https://gitlab.com/garuda-linux/firedragon/firedragon12/-/releases/v12.8.1) — 2026-02-14 — [`v12.8.0`…`v12.8.1`](https://gitlab.com/garuda-linux/firedragon/firedragon12/-/compare/v12.8.0...v12.8.1)
+
+### 🚀 Features
+
+- *(assets)* Add VCS browser URLs to metainfo files — [`b2fc662d…`](https://gitlab.com/garuda-linux/firedragon/firedragon12/-/commit/b2fc662d93a9a00647790804a766e919214a7972)
+
+### ⚙️ Miscellaneous Tasks
+
+- Update to firefox 147.0.3 — [`bf1e688c…`](https://gitlab.com/garuda-linux/firedragon/firedragon12/-/commit/bf1e688c7266750b36c5b2ea7cb914e59d0d174d)
+
 ## [FireDragon v12.8.0](https://gitlab.com/garuda-linux/firedragon/firedragon12/-/releases/v12.8.0) — 2026-02-01 — [`v12.7.0`…`v12.8.0`](https://gitlab.com/garuda-linux/firedragon/firedragon12/-/compare/v12.7.0...v12.8.0)
 
 ### 🐛 Bug Fixes

@@ -53,6 +53,10 @@
   </screenshots>
   <content_rating type="oars-1.1"/>
   <releases>
+    <release version="v12.8.1" date="2026-02-14">
+      <url type="details">https://gitlab.com/garuda-linux/firedragon/firedragon12/-/releases/v12.8.1</url>
+      <description/>
+    </release>
     <release version="v12.8.0" date="2026-02-01">
       <url type="details">https://gitlab.com/garuda-linux/firedragon/firedragon12/-/releases/v12.8.0</url>
       <description/>
