@@ -1,9 +1,9 @@
 {
   "name": "noraneko-bin",
   "version": "12.8.1",
-  "firefox": "147.0.3",
+  "firefox": "147.0.4",
   "release": {
-    "firefox": "147.0.3",
+    "firefox": "147.0.4",
     "floorp": "12.2.1-dev"
   },
   "description": "",
