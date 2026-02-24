@@ -1,8 +1,8 @@
 diff --git a/python/mozboot/mozboot/bootstrap.py b/python/mozboot/mozboot/bootstrap.py
-index 7e8d5e6b951a..bc1034dc22b9 100644
+index 0036e37753ef..8d6983b674a9 100644
 --- a/python/mozboot/mozboot/bootstrap.py
 +++ b/python/mozboot/mozboot/bootstrap.py
-@@ -44,27 +44,14 @@ from mozboot.void import VoidBootstrapper
+@@ -44,26 +44,13 @@ from mozboot.void import VoidBootstrapper
  from mozboot.windows import WindowsBootstrapper
  
  APPLICATION_CHOICE = """
@@ -21,19 +21,18 @@ index 7e8d5e6b951a..bc1034dc22b9 100644
  %s
  Your choice: """
  
- APPLICATIONS = OrderedDict(
-     [
--        ("Firefox for Desktop Artifact Mode", "browser_artifact_mode"),
--        ("Firefox for Desktop", "browser"),
--        ("GeckoView/Firefox for Android Artifact Mode", "mobile_android_artifact_mode"),
--        ("GeckoView/Firefox for Android", "mobile_android"),
--        ("SpiderMonkey JavaScript engine", "js"),
-+        ("Noraneko for Desktop Artifact Mode", "browser_artifact_mode"),
-+        ("Noraneko for Desktop", "browser"),
-     ]
- )
+ APPLICATIONS = OrderedDict([
+-    ("Firefox for Desktop Artifact Mode", "browser_artifact_mode"),
+-    ("Firefox for Desktop", "browser"),
+-    ("GeckoView/Firefox for Android Artifact Mode", "mobile_android_artifact_mode"),
+-    ("GeckoView/Firefox for Android", "mobile_android"),
+-    ("SpiderMonkey JavaScript engine", "js"),
++    ("Noraneko for Desktop Artifact Mode", "browser_artifact_mode"),
++    ("Noraneko for Desktop", "browser"),
+ ])
  
-@@ -450,7 +437,8 @@ class Bootstrapper:
+ FINISHED = """
+@@ -452,7 +439,8 @@ class Bootstrapper:
          elif git and checkout_type == "git":
              should_configure_git = False
              if not self.instance.no_interactive:
