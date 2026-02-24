@@ -1,5 +1,11 @@
 # FireDragon ChangeLog
 
+## [FireDragon v12.8.2](https://gitlab.com/garuda-linux/firedragon/firedragon12/-/releases/v12.8.2) — 2026-02-24 — [`v12.8.1`…`v12.8.2`](https://gitlab.com/garuda-linux/firedragon/firedragon12/-/compare/v12.8.1...v12.8.2)
+
+### ⚙️ Miscellaneous Tasks
+
+- Update to firefox 147.0.4 — [`62447898…`](https://gitlab.com/garuda-linux/firedragon/firedragon12/-/commit/62447898362c0abc32be1444c8542f73198f9322)
+
 ## [FireDragon v12.8.1](https://gitlab.com/garuda-linux/firedragon/firedragon12/-/releases/v12.8.1) — 2026-02-14 — [`v12.8.0`…`v12.8.1`](https://gitlab.com/garuda-linux/firedragon/firedragon12/-/compare/v12.8.0...v12.8.1)
 
 ### 🚀 Features
