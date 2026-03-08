@@ -52,7 +52,7 @@
     },
     "SearchEngines": {
       "PreventInstalls": false,
-      "Default": "Garuda's searX",
+      "Default": "DuckDuckGo",
       "Remove": ["Bing", "Amazon.com", "eBay", "Twitter"],
       "Add": [
         {
