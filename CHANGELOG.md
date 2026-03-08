@@ -1,5 +1,11 @@
 # FireDragon ChangeLog
 
+## [FireDragon v12.9.0](https://gitlab.com/garuda-linux/firedragon/firedragon12/-/releases/v12.9.0) — 2026-03-08 — [`v12.8.3`…`v12.9.0`](https://gitlab.com/garuda-linux/firedragon/firedragon12/-/compare/v12.8.3...v12.9.0)
+
+### 🚀 Features
+
+- [**breaking**] Switch default search engine to DuckDuckGo — [`72e49a97…`](https://gitlab.com/garuda-linux/firedragon/firedragon12/-/commit/72e49a970672de0717dca97b42c8cc45cb21b672)
+
 ## [FireDragon v12.8.3](https://gitlab.com/garuda-linux/firedragon/firedragon12/-/releases/v12.8.3) — 2026-02-24 — [`v12.8.2`…`v12.8.3`](https://gitlab.com/garuda-linux/firedragon/firedragon12/-/compare/v12.8.2...v12.8.3)
 
 ### ⚙️ Miscellaneous Tasks
